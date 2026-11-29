@@ -17,6 +17,8 @@
 .projectImage{
     border-radius: 8px;
 
+    border: 1rem solid black;
+
 }
 
 .projectContainer {
