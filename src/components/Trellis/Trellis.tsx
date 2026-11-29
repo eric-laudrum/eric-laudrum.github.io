@@ -10,7 +10,7 @@ export default function TrellisSequencer({ techStack }: ProjectComponentProps) {
         <div className={styles.sectionContainer}>
             <div className={styles.videoContainer}>
                 <iframe
-                    src="https://www.youtube.com/embed/xl6ijl_q9w4"
+                    src="https://www.youtube.com/embed/s0gFxOQe0kE"
                     title="YouTube video player"
                     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                     allowFullScreen
