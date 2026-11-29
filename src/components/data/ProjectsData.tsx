@@ -44,8 +44,8 @@ const projects: Project[] = [
             "Express",
             "CSS"
         ],
-        imagePrimary: "/assets/screenshots/trellis-sequencer.jpg",
-        imageFeatured: "/assets/screenshots/trellis-square.jpeg",
+        imagePrimary: "/assets/images/Trellis-FullScreen.jpg",
+        imageFeatured: "/assets/images/Trellis-Mockup.jpg",
 
         github: "https://github.com/eric-laudrum/trellis-sequencer",
         website: "https://trellis-sequencer.vercel.app",

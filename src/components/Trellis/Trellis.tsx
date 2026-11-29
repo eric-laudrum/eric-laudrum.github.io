@@ -51,7 +51,7 @@ export default function TrellisSequencer({ techStack }: ProjectComponentProps) {
                     <div className={styles.projectImageContainer}>
                         <img
                             className={styles.projectImage}
-                            src="/assets/screenshots/trellis-sequencer.jpg"
+                            src="/assets/images/Trellis-FullScreen.jpg"
                             alt="Trellis About"
                         />
                     </div>
